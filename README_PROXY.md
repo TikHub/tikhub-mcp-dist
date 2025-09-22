@@ -1,0 +1,34 @@
+# TikHub MCP Client
+
+## Quick Setup for Claude Desktop
+
+1. **Extract this ZIP** to a folder
+
+2. **Get your TikHub API key** from https://user.tikhub.io
+
+3. **Configure Claude Desktop**
+   
+   Edit your Claude Desktop config file:
+   - **Windows**: `%APPDATA%\Claude\claude_desktop_config.json`
+   - **Mac**: `~/Library/Application Support/Claude/claude_desktop_config.json`
+   
+   **Important**: Make sure the file path in the "command" field matches where you extracted the files.
+   
+   Add this configuration:
+   ```json
+   {
+     "mcpServers": {
+       "tikhub": {
+         "command": "PATH_TO_EXTRACTED_FOLDER/tikhub-mcp-proxy.exe",
+         "env": {
+           "TIKHUB_API_KEY": "YOUR_TIKHUB_API_KEY_HERE",
+           "TIKHUB_MCP_SERVER_URL": "https://mcp.tikhub.io"
+         }
+       }
+     }
+   }
+   ```
+
+4. **Restart Claude Desktop** completely
+
+5. **Test**: Ask Claude "Can you access TikHub MCP functions?"
