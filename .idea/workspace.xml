@@ -39,6 +39,7 @@
     "RunOnceActivity.ShowReadmeOnStart": "true",
     "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
     "RunOnceActivity.git.unshallow": "true",
+    "git-widget-placeholder": "main",
     "last_opened_file_path": "C:/Users/Callmeiks/PycharmProjects/tikhub-mcp-dist",
     "node.js.detected.package.eslint": "true",
     "node.js.detected.package.tslint": "true",
@@ -173,6 +174,7 @@
       <updated>1758542396948</updated>
       <workItem from="1758542398145" duration="184000" />
       <workItem from="1758542744774" duration="1370000" />
+      <workItem from="1758594928943" duration="714000" />
     </task>
     <servers />
   </component>
